@@ -9,7 +9,6 @@ import org.bukkit.entity.TextDisplay;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.scheduler.BukkitRunnable;
 import org.bukkit.util.Transformation;
-import org.joml.AxisAngle4f;
 import org.joml.Vector3f;
 
 import java.util.*;
@@ -81,7 +80,7 @@ public class CaseManager {
         Reward won = rewards.get(0);
         for (Reward r : rewards) {
             randomVal -= r.chance;
-            if (randomVal  {
+            if (Double.compare(randomVal, 0.0)  {
             entity.setItemStack(new ItemStack(rewards.get(0).material));
             Transformation t = entity.getTransformation();
             entity.setTransformation(new Transformation(
