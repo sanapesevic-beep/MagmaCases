@@ -1,0 +1,10 @@
+name: MagmaCases
+version: 1.0
+main: ru.magmaworld.cases.MagmaCases
+api-version: '1.21'
+commands:
+  mcase:
+    description: Управление кейсами MagmaWorld
+    usage: /mcase <give|set|reload>
+    permission: magmacases.admin
+    
