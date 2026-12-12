@@ -83,11 +83,12 @@ public class CaseManager {
             randomVal -= r.chance;
             if (randomVal  {
             entity.setItemStack(new ItemStack(rewards.get(0).material));
+            Transformation t = entity.getTransformation();
             entity.setTransformation(new Transformation(
-                    new Vector3f(0, 0, 0),
-                    new AxisAngle4f(0, 0, 1, 0),
+                    t.getTranslation(),
+                    t.getLeftRotation(),
                     new Vector3f(0.8f, 0.8f, 0.8f),
-                    new AxisAngle4f(0, 0, 1, 0)
+                    t.getRightRotation()
             ));
         });
 
