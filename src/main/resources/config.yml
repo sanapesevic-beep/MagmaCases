@@ -1,0 +1,204 @@
+cases:
+  donate:
+    title: "<gradient:#9D00FF:#FF2A1F><bold>Донат-Кейс</bold></gradient>"
+    rewards:
+      spark_30:
+        chance: 18.0
+        display: "<#FF5500>Привилегия SPARK (30 дн.)"
+        material: "BLAZE_POWDER"
+        commands:
+          - "lp user %player% parent addtemp spark 30d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &6SPARK (30 дн.) &fиз Донат-Кейса!"
+      spark_60:
+        chance: 11.0
+        display: "<#FF5500>Привилегия SPARK (60 дн.)"
+        material: "BLAZE_ROD"
+        commands:
+          - "lp user %player% parent addtemp spark 60d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &6SPARK (60 дн.) &fиз Донат-Кейса!"
+      spark_90:
+        chance: 6.0
+        display: "<#FF5500>Привилегия SPARK (90 дн.)"
+        material: "FIRE_CORAL"
+        commands:
+          - "lp user %player% parent addtemp spark 90d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &6SPARK (90 дн.) &fиз Донат-Кейса!"
+      ember_30:
+        chance: 13.0
+        display: "<#FF2A1F>Привилегия EMBER (30 дн.)"
+        material: "MAGMA_CREAM"
+        commands:
+          - "lp user %player% parent addtemp ember 30d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &cEMBER (30 дн.) &fиз Донат-Кейса!"
+      ember_60:
+        chance: 8.0
+        display: "<#FF2A1F>Привилегия EMBER (60 дн.)"
+        material: "MAGMA_BLOCK"
+        commands:
+          - "lp user %player% parent addtemp ember 60d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &cEMBER (60 дн.) &fиз Донат-Кейса!"
+      ember_90:
+        chance: 4.0
+        display: "<#FF2A1F>Привилегия EMBER (90 дн.)"
+        material: "SHROOMLIGHT"
+        commands:
+          - "lp user %player% parent addtemp ember 90d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &cEMBER (90 дн.) &fиз Донат-Кейса!"
+      pyro_30:
+        chance: 8.5
+        display: "<#FF0055>Привилегия PYRO (30 дн.)"
+        material: "FIRE_CHARGE"
+        commands:
+          - "lp user %player% parent addtemp pyro 30d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &cPYRO (30 дн.) &fиз Донат-Кейса!"
+      pyro_60:
+        chance: 5.0
+        display: "<#FF0055>Привилегия PYRO (60 дн.)"
+        material: "CAMPFIRE"
+        commands:
+          - "lp user %player% parent addtemp pyro 60d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &cPYRO (60 дн.) &fиз Донат-Кейса!"
+      pyro_90:
+        chance: 2.5
+        display: "<#FF0055>Привилегия PYRO (90 дн.)"
+        material: "SOUL_CAMPFIRE"
+        commands:
+          - "lp user %player% parent addtemp pyro 90d"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &cPYRO (90 дн.) &fиз Донат-Кейса!"
+      aether_30:
+        chance: 5.5
+        display: "<#B84DFF>Привилегия AETHER (30 дн.)"
+        material: "AMETHYST_SHARD"
+        commands:
+          - "lp user %player% parent addtemp aether 30d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &dAETHER (30 дн.) &fиз Донат-Кейса!"
+      aether_60:
+        chance: 3.0
+        display: "<#B84DFF>Привилегия AETHER (60 дн.)"
+        material: "AMETHYST_CLUSTER"
+        commands:
+          - "lp user %player% parent addtemp aether 60d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &dAETHER (60 дн.) &fиз Донат-Кейса!"
+      aether_90:
+        chance: 1.5
+        display: "<#B84DFF>Привилегия AETHER (90 дн.)"
+        material: "BUDDING_AMETHYST"
+        commands:
+          - "lp user %player% parent addtemp aether 90d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &dAETHER (90 дн.) &fиз Донат-Кейса!"
+      void_30:
+        chance: 3.5
+        display: "<#9D00FF>Привилегия VOID (30 дн.)"
+        material: "ENDER_PEARL"
+        commands:
+          - "lp user %player% parent addtemp void 30d"
+          - "broadcast &5[MagmaWorld] &fИгрок &e%player% &fвыбил &5VOID (30 дн.) &fиз Донат-Кейса!"
+      void_60:
+        chance: 2.0
+        display: "<#9D00FF>Привилегия VOID (60 дн.)"
+        material: "ENDER_EYE"
+        commands:
+          - "lp user %player% parent addtemp void 60d"
+          - "broadcast &5[MagmaWorld] &fИгрок &e%player% &fвыбил &5VOID (60 дн.) &fиз Донат-Кейса!"
+      void_90:
+        chance: 1.0
+        display: "<#9D00FF>Привилегия VOID (90 дн.)"
+        material: "CRYING_OBSIDIAN"
+        commands:
+          - "lp user %player% parent addtemp void 90d"
+          - "broadcast &5[MagmaWorld] &fИгрок &e%player% &fвыбил &5VOID (90 дн.) &fиз Донат-Кейса!"
+      chrono_30:
+        chance: 2.2
+        display: "<#D400FF>Привилегия CHRONO (30 дн.)"
+        material: "CLOCK"
+        commands:
+          - "lp user %player% parent addtemp chrono 30d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &dCHRONO (30 дн.) &fиз Донат-Кейса!"
+      chrono_60:
+        chance: 1.2
+        display: "<#D400FF>Привилегия CHRONO (60 дн.)"
+        material: "RECOVERY_COMPASS"
+        commands:
+          - "lp user %player% parent addtemp chrono 60d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &dCHRONO (60 дн.) &fиз Донат-Кейса!"
+      chrono_90:
+        chance: 0.6
+        display: "<#D400FF>Привилегия CHRONO (90 дн.)"
+        material: "ECHO_SHARD"
+        commands:
+          - "lp user %player% parent addtemp chrono 90d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &dCHRONO (90 дн.) &fиз Донат-Кейса!"
+      inferno_30:
+        chance: 1.2
+        display: "<#FF2A1F><bold>Привилегия INFERNO (30 дн.)</bold>"
+        material: "NETHERITE_SCRAP"
+        commands:
+          - "lp user %player% parent addtemp inferno 30d"
+          - "broadcast &c[MagmaWorld] &fИгрок &e%player% &fвыбил &c&lINFERNO (30 дн.) &fиз Донат-Кейса!"
+      inferno_60:
+        chance: 0.7
+        display: "<#FF2A1F><bold>Привилегия INFERNO (60 дн.)</bold>"
+        material: "NETHERITE_INGOT"
+        commands:
+          - "lp user %player% parent addtemp inferno 60d"
+          - "broadcast &c[MagmaWorld] &fИгрок &e%player% &fвыбил &c&lINFERNO (60 дн.) &fиз Донат-Кейса!"
+      inferno_90:
+        chance: 0.3
+        display: "<#FF2A1F><bold>Привилегия INFERNO (90 дн.)</bold>"
+        material: "ANCIENT_DEBRIS"
+        commands:
+          - "lp user %player% parent addtemp inferno 90d"
+          - "broadcast &c[MagmaWorld] &fИгрок &e%player% &fвыбил &c&lINFERNO (90 дн.) &fиз Донат-Кейса!"
+      magma_30:
+        chance: 0.7
+        display: "<gradient:#9D00FF:#FF2A1F><bold>Привилегия MAGMA (30 дн.)</bold></gradient>"
+        material: "NETHER_STAR"
+        commands:
+          - "lp user %player% parent addtemp magma 30d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &5&lMAGMA (30 дн.) &fиз Донат-Кейса!"
+      magma_60:
+        chance: 0.4
+        display: "<gradient:#9D00FF:#FF2A1F><bold>Привилегия MAGMA (60 дн.)</bold></gradient>"
+        material: "BEACON"
+        commands:
+          - "lp user %player% parent addtemp magma 60d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &5&lMAGMA (60 дн.) &fиз Донат-Кейса!"
+      magma_90:
+        chance: 0.2
+        display: "<gradient:#9D00FF:#FF2A1F><bold>Привилегия MAGMA (90 дн.)</bold></gradient>"
+        material: "DRAGON_EGG"
+        commands:
+          - "lp user %player% parent addtemp magma 90d"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил редчайшую &5&lMAGMA (90 дн.) &fиз Донат-Кейса!"
+
+  magmustiki:
+    title: "<gradient:#9D00FF:#FF5500><bold>Кейс с Магмустиками</bold></gradient>"
+    rewards:
+      m50:
+        chance: 45.0
+        display: "<#FF5500>50 Магмустиков"
+        material: "GOLD_NUGGET"
+        commands:
+          - "p give %player% 50"
+      m150:
+        chance: 30.0
+        display: "<#FF2A1F>150 Магмустиков"
+        material: "GOLD_INGOT"
+        commands:
+          - "p give %player% 150"
+      m500:
+        chance: 15.0
+        display: "<#9D00FF>500 Магмустиков"
+        material: "RAW_GOLD_BLOCK"
+        commands:
+          - "p give %player% 500"
+      m1500:
+        chance: 10.0
+        display: "<gradient:#9D00FF:#FF2A1F><bold>1500 Магмустиков</bold></gradient>"
+        material: "GOLD_BLOCK"
+        commands:
+          - "p give %player% 1500"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fсорвал куш: &61500 Магмустиков&f!"
+
+locations: {}
+keys: {}
