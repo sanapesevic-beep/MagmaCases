@@ -174,31 +174,62 @@ cases:
   magmustiki:
     title: "<gradient:#9D00FF:#FF5500><bold>Кейс с Магмустиками</bold></gradient>"
     rewards:
-      m50:
-        chance: 45.0
-        display: "<#FF5500>50 Магмустиков"
+      m10:
+        chance: 30.0
+        display: "<#FF5500>10 Магмустиков"
         material: "GOLD_NUGGET"
         commands:
-          - "p give %player% 50"
-      m150:
-        chance: 30.0
-        display: "<#FF2A1F>150 Магмустиков"
+          - "p give %player% 10"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &610 Магмустиков &fиз Кейса с Магмустиками!"
+      m25:
+        chance: 25.0
+        display: "<#FF5500>25 Магмустиков"
+        material: "RAW_GOLD"
+        commands:
+          - "p give %player% 25"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &625 Магмустиков &fиз Кейса с Магмустиками!"
+      m50:
+        chance: 18.0
+        display: "<#FF2A1F>50 Магмустиков"
         material: "GOLD_INGOT"
         commands:
-          - "p give %player% 150"
-      m500:
-        chance: 15.0
-        display: "<#9D00FF>500 Магмустиков"
+          - "p give %player% 50"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &650 Магмустиков &fиз Кейса с Магмустиками!"
+      m100:
+        chance: 12.0
+        display: "<#FF2A1F>100 Магмустиков"
+        material: "GOLDEN_APPLE"
+        commands:
+          - "p give %player% 100"
+          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fвыбил &6100 Магмустиков &fиз Кейса с Магмустиками!"
+      m200:
+        chance: 7.0
+        display: "<#B84DFF>200 Магмустиков"
         material: "RAW_GOLD_BLOCK"
         commands:
-          - "p give %player% 500"
-      m1500:
-        chance: 10.0
-        display: "<gradient:#9D00FF:#FF2A1F><bold>1500 Магмустиков</bold></gradient>"
+          - "p give %player% 200"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &d200 Магмустиков &fиз Кейса с Магмустиками!"
+      m300:
+        chance: 4.5
+        display: "<#9D00FF>300 Магмустиков"
         material: "GOLD_BLOCK"
         commands:
-          - "p give %player% 1500"
-          - "broadcast &6[MagmaWorld] &fИгрок &e%player% &fсорвал куш: &61500 Магмустиков&f!"
+          - "p give %player% 300"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &5300 Магмустиков &fиз Кейса с Магмустиками!"
+      m400:
+        chance: 2.5
+        display: "<gradient:#9D00FF:#FF2A1F>400 Магмустиков</gradient>"
+        material: "ENCHANTED_GOLDEN_APPLE"
+        commands:
+          - "p give %player% 400"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fвыбил &5400 Магмустиков &fиз Кейса с Магмустиками!"
+      m500:
+        chance: 1.0
+        display: "<gradient:#9D00FF:#FF2A1F><bold>500 Магмустиков</bold></gradient>"
+        material: "NETHER_STAR"
+        commands:
+          - "p give %player% 500"
+          - "broadcast &d[MagmaWorld] &fИгрок &e%player% &fсорвал куш: &5&l500 Магмустиков &fиз Кейса с Магмустиками!"
 
 locations: {}
 keys: {}
