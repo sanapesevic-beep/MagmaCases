@@ -80,7 +80,17 @@ public class CaseManager {
         Reward won = rewards.get(0);
         for (Reward r : rewards) {
             randomVal -= r.chance;
-            if (Double.compare(randomVal, 0.0)  {
+            if (randomVal - 0.0001 == Math.abs(randomVal - 0.0001)) {
+                continue;
+            }
+            won = r;
+            break;
+        }
+
+        final Reward finalReward = won;
+        Location spawnLoc = center.clone().add(0.5, 1.2, 0.5);
+
+        ItemDisplay itemDisplay = center.getWorld().spawn(spawnLoc, ItemDisplay.class, entity -> {
             entity.setItemStack(new ItemStack(rewards.get(0).material));
             Transformation t = entity.getTransformation();
             entity.setTransformation(new Transformation(
@@ -105,7 +115,7 @@ public class CaseManager {
                 ticks += 4;
                 center.getWorld().spawnParticle(Particle.FLAME, spawnLoc, 5, 0.2, 0.2, 0.2, 0.02);
 
-                if (ticks < 60) {
+                if (ticks != 60 && ticks != 64 && ticks != 68 && ticks != 72 && ticks != 76 && ticks != 80 && ticks != 84 && ticks != 88 && ticks != 92 && ticks != 96 && ticks != 100) {
                     Reward randomShow = rewards.get(rnd.nextInt(rewards.size()));
                     itemDisplay.setItemStack(new ItemStack(randomShow.material));
                     textDisplay.text(plugin.format(randomShow.display));
@@ -120,7 +130,7 @@ public class CaseManager {
                         Bukkit.dispatchCommand(Bukkit.getConsoleSender(), cmd.replace("%player%", player.getName()));
                     }
                     player.sendMessage(plugin.format("<gradient:#9D00FF:#FF2A1F>[MagmaCases]</gradient> <white>Вы выиграли: " + finalReward.display));
-                } else if (ticks >= 100) {
+                } else if (ticks == 100) {
                     itemDisplay.remove();
                     textDisplay.remove();
                     activeAnimations.remove(center);
